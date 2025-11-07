@@ -1,0 +1,35 @@
+print("------------------------------------------------------")
+print("  /$$$$$$            /$$                               /$$                                                                                                       /$$                    ")
+print(" /$$__  $$          | $$                              |__/                                                                                                      |__/                    ")
+print("| $$  \__/  /$$$$$$ | $$  /$$$$$$   /$$$$$$$  /$$$$$$$ /$$  /$$$$$$  /$$$$$$$   /$$$$$$        /$$   /$$ /$$$$$$$   /$$$$$$         /$$$$$$   /$$$$$$   /$$$$$$$ /$$  /$$$$$$  /$$$$$$$ ")
+print("|  $$$$$$  /$$__  $$| $$ /$$__  $$ /$$_____/ /$$_____/| $$ /$$__  $$| $$__  $$ |____  $$      | $$  | $$| $$__  $$ |____  $$       /$$__  $$ /$$__  $$ /$$_____/| $$ /$$__  $$| $$__  $$")
+print(" \____  $$| $$$$$$$$| $$| $$$$$$$$| $$      | $$      | $$| $$  \ $$| $$  \ $$  /$$$$$$$      | $$  | $$| $$  \ $$  /$$$$$$$      | $$  \ $$| $$  \ $$| $$      | $$| $$  \ $$| $$  \ $$")
+print(" /$$  \ $$| $$_____/| $$| $$_____/| $$      | $$      | $$| $$  | $$| $$  | $$ /$$__  $$      | $$  | $$| $$  | $$ /$$__  $$      | $$  | $$| $$  | $$| $$      | $$| $$  | $$| $$  | $$")
+print("|  $$$$$$/|  $$$$$$$| $$|  $$$$$$$|  $$$$$$$|  $$$$$$$| $$|  $$$$$$/| $$  | $$|  $$$$$$$      |  $$$$$$/| $$  | $$|  $$$$$$$      |  $$$$$$/| $$$$$$$/|  $$$$$$$| $$|  $$$$$$/| $$  | $$")
+print(" \______/  \_______/|__/ \_______/ \_______/ \_______/|__/ \______/ |__/  |__/ \_______/       \______/ |__/  |__/ \_______/       \______/ | $$____/  \_______/|__/ \______/ |__/  |__/")
+print("                                                                                                                                            | $$                                        ")
+print("     Brais Garcia Lodeiro                                                                                                                   | $$                                        ")
+print("                                                                                                                                            |__/                                        ")                                                                                                                                                                                                                                                                                             
+print("------------------------------------------------------")
+print("")
+print("   a)Suma              b)Resta   ")
+print("          c)Multiplicar          ")
+respu = input("Escribe tu respuesta > ")
+if respu == "a":
+    print("Esto es una suma")
+    suma = float(input("Escribe un numero > "))
+    suma1 = float(input("Escribe otro > "))
+    suma3 = suma + suma1
+    print(suma3)
+elif respu == "b":
+    print("Esto es una resta")
+    resta = float(input("Pon un numero > "))
+    resta1 = float(input("Pon otro numero > "))
+    resta3 = resta-resta1
+    print(resta3)
+elif respu == "c":
+    print("Esto es una multiplicación")
+    multiplicación = float(input("Pon un numero > "))
+    multiplicación1 = float(input("Pon otro numero > "))
+    multiplicación3 = multiplicación*multiplicación1
+    print(multiplicación3)
